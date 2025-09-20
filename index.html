@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="en" >
+<head>
+  <meta charset="UTF-8">
+  <title>LAGOA</title>
+  <link rel="stylesheet" href="./style.css">
+
+</head>
+<body>
+<!-- partial:index.partial.html -->
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Guardião da Lagoa — Lagoa da Telha</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="app">
+    <header class="topbar">
+      <h1>Guardião da Lagoa — Lagoa da Telha</h1>
+      <p class="subtitle">Um jogo divertido sobre a história e a preservação da Lagoa da Telha 🌿🐟</p>
+    </header>
+
+    <main class="main">
+      <section class="game-panel">
+        <div id="message" class="message">
+          Bem-vindo(a)! Clique em <strong>Iniciar Jogo</strong> e se torne um Guardião da Lagoa ❤️
+        </div>
+
+        <div class="controls">
+          <button id="startBtn" type="button">▶️ Iniciar Jogo</button>
+          <div id="progress" class="progress">
+            <div id="progressBar"></div>
+          </div>
+        </div>
+
+        <!-- Quiz -->
+        <div id="quiz-container" class="panel" style="display:none;">
+          <h2>Pergunta</h2>
+          <p id="question"></p>
+          <div id="options" class="options"></div>
+        </div>
+
+        <!-- Enigma -->
+        <div id="riddle-container" class="panel" style="display:none;">
+          <h2>Enigma</h2>
+          <p id="riddle"></p>
+          <div class="riddle-row">
+            <input id="riddle-answer" placeholder="Digite sua resposta" autocomplete="off" />
+            <button id="riddleBtn" type="button">Responder</button>
+          </div>
+        </div>
+
+        <!-- Caça-Palavras -->
+        <div id="wordsearch-container" class="panel" style="display:none;">
+          <h2>Caça-Palavras</h2>
+          <p class="helper">Ache as palavras ligadas à Lagoa da Telha:</p>
+          <div id="word-list" class="word-list"></div>
+          <div id="wordsearch" class="wordsearch-grid"></div>
+          <p id="found-words">Palavras encontradas: Nenhuma</p>
+        </div>
+
+        <!-- Coleta -->
+        <div id="collect-container" class="panel" style="display:none;">
+          <h2>Coleta Dinâmica</h2>
+          <p class="helper">Clique no lixo antes que chegue ao chão. Evite tocar na natureza.</p>
+          <div id="collect-game" class="collect-area"></div>
+          <div class="collect-stats">
+            <span id="collect-score">Pontos: 0</span>
+            <span id="collect-time">Tempo: 0s</span>
+          </div>
+        </div>
+      </section>
+
+      <aside class="board-panel">
+        <h2>Tabuleiro</h2>
+        <div id="board" class="board-grid"></div>
+        <p id="player-position">Posição: 0 / 49</p>
+        <div class="legend">
+          <span class="legend-item">P = jogador</span>
+          <span class="legend-item">⚠️ = surpresa</span>
+        </div>
+      </aside>
+    </main>
+
+    <footer class="footer">
+      <small>Jogo desenvolvido por <strong>Pedro Nolan Lucas</strong></small>
+    </footer>
+  </div>
+
+  <!-- Modal Narrativa -->
+  <div id="narrative-modal" class="modal" style="display:none;">
+    <div class="modal-content">
+      <p id="narrative-text"></p>
+      <button id="narrative-continue" type="button">Continuar</button>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
+<!-- partial -->
+  <script  src="./script.js"></script>
+
+</body>
+</html>
